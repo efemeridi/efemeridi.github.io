@@ -18,4 +18,4 @@ layout: page
 |La ricerca del principio|[Indicazioni per lo studio](/materiali/I_A_bil/filosofia/PROGRAMMI/02_apparenza_e_realta_zenone_democrito.pdf/)
 |La filosofia ad Atene|[Per avviare il discorso](/materiali/I_A_bil/filosofia/03_SOFISTI_SOCRATE/OBAMA_SOTTO_ACROPOLI.pdf/)
 |La filosofia ad Atene|[Erodoto, Il logos tripolitikos](/materiali/I_A_bil/filosofia/03_SOFISTI_SOCRATE/ERODOTO_Il_logos_tripolitikos_STORIE.pdf/)
-|La filosofia ad Atene|[ἀνθρωπίνη σοφία](/materiali/I_A_bil/filosofia/PROGRAMMI/02_apparenza_e_realta_zenone_democrito.pdf/)
+|La filosofia ad Atene|[ἀνθρωπίνη σοφία](/materiali/I_A_bil/filosofia/03_SOFISTI_SOCRATE/anthropine_sophia_2026_biligue_parte_1.pdf/)
